@@ -317,6 +317,14 @@ body {
   transform: translateX(2px);
 }
 
+/* 쿠팡 파트너스 고지 */
+.partner-note {
+  margin: 10px 4px 0;
+  font-size: .74rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 .empty {
   margin: 8px 0 0;
   padding: 22px;

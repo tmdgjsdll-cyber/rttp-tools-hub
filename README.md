@@ -18,6 +18,19 @@
 | 📱 알뜰폰 요금제 실시간 비교 · 알뜰픽 | https://rttp.kr |
 | 📺 유튜브 채널 @돼지남자 | https://www.youtube.com/@돼지남자 |
 
+### 🛒 영상 속 쿠팡 추천템 (쿠팡 파트너스)
+
+| 상품 | 링크 |
+|---|---|
+| 💧 홈플래닛 초음파 가습기 4L | https://link.coupang.com/a/jBA37LCeHI |
+| 🔥 한일전기 PTC 미니 온풍기 | https://link.coupang.com/a/jBA6HNUB2G |
+| 🛏️ 한일의료기 탄소열선 전기요 | https://link.coupang.com/a/jBA8olgB9o |
+| 💆 풀리오 목 어깨 온열 마사지기 V3 | https://link.coupang.com/a/jBVe6JuQcm |
+| 🔋 벤딕트 자동차 점프스타터 12V | https://link.coupang.com/a/jBVhk8VWyO |
+| 👔 필립스 핸디형 스팀다리미 1000 | https://link.coupang.com/a/jBViMPdEnQ |
+
+> 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+
 ## 구조
 
 - `index.html` — 허브 페이지 (다크/라이트 테마 자동 + 토글, 도구 검색 필터)
